@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "fotoperfil">
+        <div class = "imagemperfil">
+            <img src="download.jpg" alt="foto-perfil">
+        </div>
+
+        <h1>Octávio Marques</h1>
+        <p class = "subtitle"> Desenvolvedor Web</p>
+        <p class = "bio"> Olá, me chamo Octávio Marques e sou um desenvolvedor em desenvolvimento. Atualmente curso o segundo período em Ciências da Computação na Universidade Estácio de Sá, onde pretendo me formar.
+        
+        </p>
+        <div class = "skills">
+            <button class ="skills-button html">HTML</button>
+            <button class ="skills-button css">CSS</button>
+            <button class ="skills-button javascript">JavaScript</button>
+            <button class ="skills-button react">React</button>
+        </div>
+
+        <div class = "links">
+            <a href="#">LinkeDin</a>
+            <a href="#">GitHub</a>
+            <a href="#">Instagram</a>
+        </div>
+    </div>
+</body>
+</html>
+
+////////////////////////////////////// 
+
+body {
+    font-family: Arial;
+    background-color: rgb(61, 10, 179);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.fotoperfil {
+    background-color: rgb(39, 105, 105);
+    border-radius: 10px;
+    box-shadow: 8px;
+    text-align: center;
+    padding: 30px;
+    max-width: 400px;
+    width: 100%;
+}
+
+.imagemperfil{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 3px solid rgb(141, 165, 37);
+}
+
+.imagemperfil img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1{
+    font-size: 24px;
+    color: rgb(134, 25, 25);
+    margin: 0 0 20px;
+}
+
+.subtitle{
+    color: rgb(148, 62, 62);
+    font-size: 16px;
+    margin: 0 0 20px;
+}
+
+.bio{
+    color: rgb(241, 243, 243);
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.skills-button {
+    border: 1px solid;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.skills-button:hover {
+    opacity: 0.8;
+}
+
+.html {
+    background-color: rgb(31, 30, 31);
+    color: white; border-color: #0c0a58;
+}
+
+.css{
+    background-color: rgb(8, 8, 8);
+    color: white; border-color: #e34c26;
+}
+
+.javascript{
+    background-color: rgb(10, 10, 10);
+    color: white; border-color: #267594;
+}
+
+.react{
+    background-color: rgb(34, 32, 34);
+    color: white; border-color: #139c7a;
+}
+
+.links a {
+    color:aliceblue;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.links a:hover{
+    text-decoration: underline;
+}

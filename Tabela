@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Produtos</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <h1>Tabela de Produtos</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Descrição</th>
+                <th>Preço (R$)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Notebook</td>
+                <td>Smartphone 256gb</td>
+                <td>1.400,00</td>
+            </tr>
+            <tr>
+                <td>Monitor 240hz</td>
+                <td>Monitor Alienware de 23.5 polegadas com resolução Full HD 240hz 1ms</td>
+                <td>3.700,00</td>
+            </tr>
+            <tr>
+                <td>Mouse Gamer sem fio</td>
+                <td>Mouse Logitech G Pro Wireless</td>
+                <td>599,99</td>
+            </tr>
+            <tr>
+                <td>Teclado Gamer</td>
+                <td>Teclado mecânico com iluminação RGB</td>
+                <td>140,00</td>
+            </tr>
+            <tr>
+                <td>Cadeira Gamer Confortável</td>
+                <td>Cadeira Redragon Confortável/td>
+                <td>699,99</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+
+//////////////////////////////
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #20926c;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #c21919;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #a8c03e;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+thead {
+    background-color: #386e8e; 
+    color: #ff0000;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #d9ff00;
+}
+
+
+tbody tr:nth-child(even) {
+    background-color: #5b1ab1; 
+}
+
+
+tbody tr:hover {
+    background-color: #706975;
+    cursor: pointer;
+}
+
+
+td:first-child {
+    font-weight: bold;
+}
